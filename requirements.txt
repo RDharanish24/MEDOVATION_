@@ -1,0 +1,13 @@
+# Common
+flask
+python-dotenv
+
+# AI Chatbot
+google-genai
+pyttsx3
+
+# ML Model
+pandas
+scikit-learn
+joblib
+numpy
